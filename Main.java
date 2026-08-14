@@ -21,13 +21,22 @@ public class Main {
         p2.andar(2);
         p2.andar(2);*/
 
-        circulo c1 = new circulo(10);
+        /*circulo c1 = new circulo(10);
         c1.area();
         c1.comprimento();
 
         circulo c2 = new circulo(2);
         c2.area();
-        c2.comprimento();
+        c2.comprimento();*/
+
+
+        //Data data = new Data(0, 0, 0, null); //a hora esta nulla porque aind anão reservamos memoria para ela, ainda não passamos nenhum parametro
+        Hora hora = new Hora(19,14,24);
+        Data data = new Data(14, 8, 2026, hora);
+        System.out.println(data.dia);
+        System.out.println(data.hora.minutos);
+
+
 
     }
 }
