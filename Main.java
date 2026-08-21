@@ -31,10 +31,13 @@ public class Main {
 
 
         //Data data = new Data(0, 0, 0, null); //a hora esta nulla porque aind anão reservamos memoria para ela, ainda não passamos nenhum parametro
-        Hora hora = new Hora(19,14,24);
+        /*Hora hora = new Hora(19,14,24);
         Data data = new Data(14, 8, 2026, hora);
         System.out.println(data.dia);
-        System.out.println(data.hora.minutos);
+        System.out.println(data.hora.minutos);*/
+
+        Departamento dn = new Departamento(201,"moda");
+        System.out.println(dn.toString());
 
 
 

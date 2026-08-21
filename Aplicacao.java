@@ -5,6 +5,6 @@ public class Aplicacao {
     Endereco endereco = new Endereco("Rua francisco da costa lins", 15, "coelhos", "recife", "pernambuco");
     
     Cliente cliente = new Cliente("Willyanne", "9856", "017485324", telefone , data , endereco );
-    System.out.println(cliente.);
+    System.out.println(cliente.nome);
     }
 }
