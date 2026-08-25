@@ -1,14 +1,19 @@
 public class pessoa{
     int idade;
-    String nome;
-    String cpf;
-    int distancia;
+    private String nome;
+    private String cpf;
+    private int distancia;
+    private String senha;
+    private static int cont = 0;
 
     pessoa(int idade, String nome, String cpf, int distancia){
         this.idade = idade;
         this.nome = nome;
         this.cpf = cpf;
         this.distancia = distancia;
+        this.senha = senha;
+        cont ++;
+
     }
 
      pessoa(int idade, String nome, String cpf){
@@ -16,6 +21,11 @@ public class pessoa{
         this.nome = nome;
         this.cpf = cpf;
         this.distancia = 0;
+    }
+
+    public pessoa(String nome, String senha){
+        this.senha = senha;
+        this.nome =  nome;
     }
 
     void andar(int distancia){
