@@ -7,11 +7,20 @@ public class Departamento {
         this.nome = nome;
     }
     public int getCodigo(){
-        return this.codigo;
+        return codigo;
     }
     
     public int setCodigo(){
-        return this.codigo;
+        return codigo;
+    }
+
+    public void setCodigo(int codigo){
+    if(codigo < 0){
+        throw new illegalArgumentException(
+            "o codigo não pode ser menor que zero"
+        );
+    }
+    this.codigo = codigo;
     }
 
     public String getNome(){
@@ -24,6 +33,6 @@ public class Departamento {
 
     @Override
     public String toString() {
-        return "O departamento de codigo: " +  this.codigo + " " + "Corresponde ao departamento de: " + this.nome;
+        return "O departamento de codigo: " +  setCodigo + " " + "Corresponde ao departamento de: " + this.nome;
     }
 }
