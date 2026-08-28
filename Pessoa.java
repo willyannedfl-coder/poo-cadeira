@@ -1,12 +1,13 @@
-public class pessoa{
-    int idade;
+public class Pessoa{
+    private int idade;
     private String nome;
     private String cpf;
     private int distancia;
     private String senha;
     private static int cont = 0;
+    private String info;
 
-    pessoa(int idade, String nome, String cpf, int distancia){
+    Pessoa(int idade, String nome, String cpf, int distancia){
         this.idade = idade;
         this.nome = nome;
         this.cpf = cpf;
@@ -16,14 +17,34 @@ public class pessoa{
 
     }
 
-     pessoa(int idade, String nome, String cpf){
+     Pessoa(int idade, String nome, String cpf){
         this.idade = idade;
         this.nome = nome;
         this.cpf = cpf;
         this.distancia = 0;
     }
 
-    public pessoa(String nome, String senha){
+    Pessoa(String nome, int idade, String info){
+        this.nome = nome;
+        this.idade = idade;
+        this.info = info;
+        
+    }
+    PessoaFisica(String nome, int idade, String info){
+        this.nome = nome;
+        this.idade = idade;
+        this.info = info;
+
+    }
+    PessoaJuridica(String nome, int idade, String info){
+        this.nome = nome;
+        this.idade = idade;
+        this.info = info;
+
+    }
+    
+
+    public Pessoa(String nome, String senha){
         this.senha = senha;
         this.nome =  nome;
     }

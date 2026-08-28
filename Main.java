@@ -1,5 +1,5 @@
-public class Main {
-    public static void main(String[] args) {
+//public class Main {
+    //public static void main(String[] args) {
         //pessoa p = new pessoa(20, "daniel", "12345678999", 45);
         /*p.idade = 20;
         p.nome = "daniel";
@@ -36,8 +36,8 @@ public class Main {
         System.out.println(data.dia);
         System.out.println(data.hora.minutos);*/
 
-        Departamento dn = new Departamento(201,"moda");
-        System.out.println(dn.toString());
+       // Departamento dn = new Departamento(201,"moda");
+      //  System.out.println(dn.toString());
 
 
 

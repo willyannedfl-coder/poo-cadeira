@@ -1,6 +1,6 @@
 package encapsulamento;
 
-public class Pessoa {
+public class Pessoap {
     private String nome;
     private int idade;
 
